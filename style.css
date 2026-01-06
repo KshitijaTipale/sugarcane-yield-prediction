@@ -1,0 +1,89 @@
+/* Main container styling */
+.main {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+h1 {
+    color: #2e7d32; /* Green shade for agriculture */
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #388e3c;
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
+
+h3 {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* Metrics Cards (Streamlit uses st.metric) */
+div[data-testid="stMetricValue"] {
+    color: #2e7d32;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #666;
+    font-weight: 500;
+}
+
+/* Custom Prediction Box */
+.prediction-box {
+    background: linear-gradient(135deg, #a5d6a7 0%, #66bb6a 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.prediction-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.prediction-value {
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #eee;
+}
+
+/* Buttons */
+.stButton>button {
+    background-color: #2e7d32;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    padding: 0.5rem 1rem;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.stButton>button:hover {
+    background-color: #1b5e20;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Input fields */
+.stSelectbox label, .stNumberInput label {
+    color: #444;
+    font-weight: 500;
+}
